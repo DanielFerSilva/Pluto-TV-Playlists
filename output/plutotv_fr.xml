@@ -23405,6 +23405,11 @@ de la ville.</desc>
         <desc>Elvis adapte ici à l'écran un personnage qu'il a bien connu dans la vie réelle : un G.I. chanteur en Allemagne de l'Ouest. Désireux d'ouvrir une boîte de nuit aux États-Unis après son retour, il prend part à un pari pour réunir l'argent nécessaire.</desc>
         <icon src="https://images.pluto.tv/series/64e5a498445a8a00134165ca/tile_1779649922425.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="5f8ed168f72fcd0007e56269" start="20261210124437 +0000" stop="20261210142937 +0000">
+        <title>Easy Come, Easy Go</title>
+        <desc>Pour son dernier jour dans la Marine américaine, le plongeur Elvis découvre un trésor dans une épave de navire. Pour son premier jour en tant que civil, Elvis commence le métier qu'il fait de mieux : chasseur de trésors !</desc>
+        <icon src="https://images.pluto.tv/series/64ccd05fb97a1e0013b4e8b5/tile_1783697402847.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="5f8ed1ff5c39700007e2204a" start="20261210080149 +0000" stop="20261210103149 +0000">
         <title>Le 12ème Homme</title>
         <desc>Durant la Seconde Guerre mondiale, douze membres de la Résistance embarquent à bord d'un bateau de pêche pour saboter des installations militaires allemandes en mer du Nord. Tous sont capturés et torturés, sauf l'un d'entre eux qui réussit à s'échapper.</desc>
@@ -27569,6 +27574,11 @@ est prêt à se sacrifier, un loup bleu apparaît.</desc>
         <title>2014 FIFA World Cup</title>
         <desc>Argentina, after an impressive Group F win led by captain Lionel Messi, battles Switzerland, who finished second in Group E. From Arena de São Paulo in São Paulo, Brazil.</desc>
         <icon src="https://images.pluto.tv/series/67b36b7c96446070bd3ce0b9/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="660c2a2d2433010008df7e92" start="20261210132400 +0000" stop="20261210134100 +0000">
+        <title>Maradona: His Legacy</title>
+        <desc>All the legendary moments of Diego Armando Maradona's illustrious career.</desc>
+        <icon src="https://images.pluto.tv/series/67d8162ac0cd055640d35ce7/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="66c45b36a72e7b0008a2b291" start="20261210080000 +0000" stop="20261210090000 +0000">
         <title>Top stories from CNN</title>

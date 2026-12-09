@@ -13713,6 +13713,11 @@ Estrella Invitada: Damian Lewis.</desc>
         <desc>En su primera misión en Investigación Criminal, Nick Tschiller descubre un piso usado para explotar a menores. Un violento tiroteo acaba con la muerte de tres miembros del Clan Astan, desatando un peligroso conflicto.</desc>
         <icon src="https://images.pluto.tv/series/6aa8fc6a7102b85b82520d6e/tile_1789459563466.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="5f1ac2591dd8880007bb7d6d" start="20261210044017 +0000" stop="20261210061937 +0000">
+        <title>El Gran Dolor</title>
+        <desc>Nick Tschiller y Yalcin Guemer siguen enfrentándose al clan Astan. Cuando Nick descubre la implicación de políticos alemanes en sus crímenes, su exmujer y su hija son secuestradas para obligarlo a guardar silencio.</desc>
+        <icon src="https://images.pluto.tv/series/6aa8ff38ef1ef94779e5316e/tile_1789460281419.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="5f1ac8099c49f600076579b2" start="20261209233338 +0000" stop="20261210012638 +0000">
         <title>Un padre de cuidado</title>
         <desc>La vida de Joe (Tim Allen) no hace sino empeorar. Cuando es golpeado por su compañero de trabajo, Joe decide que las cosas van a cambiar y pasará de ser un nadie a un alguien.</desc>
@@ -24870,6 +24875,11 @@ Estrella Invitada: Sienna Miller.</desc>
         <desc>Una madre lucha por comprender el por qué su hija se retira a su propio mundo de silencio. La historia prosigue el trabajo de Ruth Matthews (Kathleen Turner) y su difunto esposo restaurando ruinas mayas, un trabajo que causó la muerte de él un año antes.</desc>
         <icon src="https://images.pluto.tv/series/610bf38494c1ec00137659f7/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="5f1ac947dcd00d0007937c08" start="20261210125214 +0000" stop="20261210143814 +0000">
+        <title>El Chico de la Burbuja de Plástico</title>
+        <desc>Cuenta la historia de Tod Lubitch, un niño que nace con una deficiencia en su sistema inmunológico y que debe crecer y permanecer toda su vida confinado en un ambiente estéril. Pero se enamora y deberá elegir entre vivir plenamente o confinado.</desc>
+        <icon src="https://images.pluto.tv/series/6405a758c33aa40013039515/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="5f1ac9a2d3611d0007a844bb" start="20261210075603 +0000" stop="20261210095903 +0000">
         <title>Mi casa en París</title>
         <desc>Mathias, un desventurado neoyorquino sin esposa, sin hijos y sin un céntimo, hereda de su padre, con quien no se hablaba, una enorme en casa en París, de la que quiere deshacerse lo antes posible.</desc>
@@ -27584,6 +27594,11 @@ Joven Bean + En Rosa</desc>
         <title>2014 FIFA World Cup</title>
         <desc>Argentina, after an impressive Group F win led by captain Lionel Messi, battles Switzerland, who finished second in Group E. From Arena de São Paulo in São Paulo, Brazil.</desc>
         <icon src="https://images.pluto.tv/series/67b36b7996446070bd3cdd22/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="660c29f80cd4630008f1547c" start="20261210132400 +0000" stop="20261210134100 +0000">
+        <title>Maradona: His Legacy</title>
+        <desc>All the legendary moments of Diego Armando Maradona's illustrious career.</desc>
+        <icon src="https://images.pluto.tv/series/67d81629c0cd055640d35b38/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="67517f923a61d40008c451f0" start="20261210075700 +0000" stop="20261210085000 +0000">
         <title>Hitler, el Adicto</title>
