@@ -90,4 +90,4 @@ Some modifications and customization were made for this repository.
 
 EPG data provided by [Matt Huisman](https://github.com/matthuisman)  
 Source: https://github.com/matthuisman/i.mjh.nz
-Available regions: br, ca, de, es, fr, it, uk, us - generated as output/plutotv_<region>.m3u8 (for example output/plutotv_br.m3u8 for Brazil).
+Available regions: br, ca, de, es, fr, it, uk, us, ar, at, bo, ch, cl, co, cr, dk, do, ec, gt, hn, mx, ni, no, pa, pe, py, se, sv, uy, ve - generated as output/plutotv_<region>.m3u8 (for example output/plutotv_br.m3u8 for Brazil).
