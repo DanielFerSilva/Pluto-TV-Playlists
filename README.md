@@ -7,6 +7,7 @@
 # Pluto TV Playlists
 
 This repository provides an automatically updated Pluto TV M3U playlist with EPG.  
+
 **Important:** Each user must use their own unique `client_id` (UUID) to avoid stream conflicts on Pluto TV servers.
 
 ---
@@ -89,3 +90,4 @@ Some modifications and customization were made for this repository.
 
 EPG data provided by [Matt Huisman](https://github.com/matthuisman)  
 Source: https://github.com/matthuisman/i.mjh.nz
+Available regions: br, ca, de, es, fr, it, uk, us - generated as output/plutotv_<region>.m3u8 (for example output/plutotv_br.m3u8 for Brazil).
